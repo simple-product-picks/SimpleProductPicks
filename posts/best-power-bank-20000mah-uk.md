@@ -105,7 +105,7 @@ A laptop charges from one port, so read a bank's single-port figure, not its tot
 
 ## Want a smaller pack?
 
-A 10000mAh pack holds half the capacity: about two full charges of a 4000mAh phone against about four from 20000mAh, by the sums in our [guide to how many charges you get from a 20000mAh power bank](how-many-charges-from-a-20000mah-power-bank.html). For 10000mAh, our [MagSafe power bank guide](best-magsafe-power-bank-uk.html) has the Anker MagGo and the UGREEN MagFlow (which has a built-in cable), both of which snap onto the back of an iPhone.
+A 10000mAh pack holds half the capacity, so it gives about half the phone charges; the FAQ below works the sum through. For 10000mAh, our [MagSafe power bank guide](best-magsafe-power-bank-uk.html) has the Anker MagGo and the UGREEN MagFlow (which has a built-in cable), both of which snap onto the back of an iPhone.
 
 ## The bank we carry ourselves
 
@@ -118,6 +118,9 @@ The bank we own and fly with is Anker's 25000mAh Travel Essential. It has two US
 With the capacity fixed at 20000mAh, we compared what decides the buy: the USB-C wattage from one port, how many outputs there are and of which kind, and whether a cable is built in. Wattage, port and watt-hour figures come from each maker's listing title or product page, with the table's watt-hours worked out only from a voltage the maker states, and the flight rules from the CAA and FAA pages listed under Sources.
 
 ## FAQ
+
+**Q: How many phone charges do I get from a 20000mAh power bank?**
+A: About four full charges of a 4000mAh phone, not five. UGREEN says the cells "usually sit at 3.7V" while the phone is fed at 5V or more, and Anker gives a phone battery's voltage as 3.87V, so 20000mAh is about 19,100mAh on the phone's terms. Anker puts conversion loss at "typically, 10-15%" and cable loss at "typically around 5%", which leaves about 15,400 to 16,350mAh: 3.9 to 4.1 charges. A 10000mAh bank gives about two.
 
 **Q: Can I take a 20000mAh power bank on a flight?**
 A: Yes, in hand luggage. A 20000mAh bank at 3.7V works out at about 74Wh, inside the FAA's 100Wh per-battery limit for US flights (larger spares, two at most, need airline approval), and both the FAA ("carry-on baggage only") and the UK CAA keep power banks out of the hold. Airlines can be stricter, so check yours; our [power bank flight rules guide](power-bank-flight-rules-uk.html) covers larger packs and using a bank on board, and our [power banks for long flights guide](best-power-bank-for-long-flights.html) picks for cabin use.

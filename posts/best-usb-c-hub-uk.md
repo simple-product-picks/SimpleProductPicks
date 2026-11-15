@@ -97,8 +97,7 @@ For camera cards, the 7-in-1 has the reader built in. If you offload camera card
 
 - On a **MacBook Air M1**? See our [best USB-C hub for the MacBook Air M1](best-usb-c-hub-for-macbook-air-m1.html).
 - Using an **iPad Pro**? The same [MacBook Air M1 hub guide](best-usb-c-hub-for-macbook-air-m1.html) has a section on which pick suits an iPad Pro desk.
-- Docking a **Lenovo ThinkPad** at a desk? Our [USB-C docking station guide](best-usb-c-docking-station-uk.html) has a section on it.
-- Running **two monitors**? Dual-display support is fussy, so read the [best USB-C hub for dual monitors](best-usb-c-hub-for-dual-monitors.html).
+- Docking a **Lenovo ThinkPad**, or running **two or three monitors** from one laptop? Our [USB-C docking station guide](best-usb-c-docking-station-uk.html) has a two-screen pick, a three-screen pick and a ThinkPad section.
 
 ## How we chose
 

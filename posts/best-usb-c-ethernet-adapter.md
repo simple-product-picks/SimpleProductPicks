@@ -118,7 +118,7 @@ A single-purpose adapter keeps the checklist short: Ethernet speed class, the US
 A: Yes. UGREEN says its 2.5G adapter is "backward compatible with 1000/100/10Mbps", so it simply runs at Gigabit on a Gigabit router.
 
 **Q: Why is my USB-C Ethernet adapter slow?**
-A: Check the chain. A router LAN port limited to 100Mbps, an old or damaged cable, or a USB-C port that only runs at USB 2.0 speeds will all cap your speed well below what the adapter itself can do. Our explainer on whether [a USB-C Ethernet adapter slows your internet](usb-c-ethernet-adapter-speed-explained.html) walks through the three ceilings, including the USB port limit, in detail.
+A: Check the chain. A router LAN port limited to 100Mbps, an old or damaged cable, or a USB-C port that only runs at USB 2.0 speeds will all cap your speed well below what the adapter itself can do. Move the adapter to a USB-C port that runs at USB 3.2, which starts at 5Gbps, and if a hub sits in between, its own link to the laptop caps the adapter too.
 
 ---
 

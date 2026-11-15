@@ -64,7 +64,7 @@ Yes, on any iPad with a USB-C port. Apple's support page for that port lists "US
 
 ## Do you need gigabit, or is that overkill on an iPad?
 
-Both picks are gigabit. The faster 2.5G and 5G classes suit machines that move large files across a home network, like a laptop or a NAS, while an iPad is a client device, so we haven't picked one for it here. The port an adapter plugs into can also hold it below its rating, and our explainer on whether [a USB-C Ethernet adapter slows your internet](usb-c-ethernet-adapter-speed-explained.html) walks through that.
+Both picks are gigabit. The faster 2.5G and 5G classes suit machines that move large files across a home network, like a laptop or a NAS, while an iPad is a client device, so we haven't picked one for it here. The port an adapter plugs into can also hold it below its rating, and the FAQ in our [USB-C Ethernet adapter guide](best-usb-c-ethernet-adapter.html) covers that limit along with the router and cable ones.
 
 ## What if you need to charge the iPad at the same time?
 

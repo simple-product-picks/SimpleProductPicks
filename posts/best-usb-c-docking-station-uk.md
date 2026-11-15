@@ -42,7 +42,7 @@ Scorecard: Capability 9.8/10 - Versatility 9.8/10 - Build 8.5/10 - Value 8.9/10 
 
 Fit for this guide: Dual 4K@60Hz for two monitors covers a docking desk that stops at two screens.
 
-For a desk that stops at two screens, this 10-in-1 dock's listing title promises "Dual 4K@60Hz", so both monitors get 4K at 60Hz from the one cable to the laptop. That title names neither its video sockets nor a charging figure, so check the listing for both against your monitors and your laptop. We dig into two-screen setups properly in our [dual monitor hub guide](best-usb-c-hub-for-dual-monitors.html).
+For a desk that stops at two screens, this 10-in-1 dock's listing title promises "Dual 4K@60Hz", so both monitors get 4K at 60Hz from the one cable to the laptop. That title names neither its video sockets nor a charging figure, so check the listing for both against your monitors and your laptop.
 
 **Pros**
 - ✓ Two monitors at dual 4K@60Hz, per its listing title

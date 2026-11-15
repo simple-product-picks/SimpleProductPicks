@@ -1,6 +1,6 @@
 # Best USB C Hub For MacBook Air M1 2026
 
-Apple gives the MacBook Air M1 "Two Thunderbolt / USB 4 ports", and its tech specs list support for "One external display". So a hub for this Air needs one video output, not two: each pick's listing title names 4K HDMI. For a laptop that drives two screens, our [dual-monitor hub guide](best-usb-c-hub-for-dual-monitors.html) covers the hubs that can. What separates these three is the rest: pass-through charging, how many connections each packs in, Ethernet and data speed. If you're weighing hubs in general rather than for the Air in particular, our [best USB-C hubs guide](best-usb-c-hub-uk.html) sorts them by how many ports you'll actually fill.
+Apple gives the MacBook Air M1 "Two Thunderbolt / USB 4 ports", and its tech specs list support for "One external display". So a hub for this Air needs one video output, not two: each pick's listing title names 4K HDMI. For a laptop that drives two screens, our [USB-C docking station guide](best-usb-c-docking-station-uk.html) covers the docks that can. What separates these three is the rest: pass-through charging, how many connections each packs in, Ethernet and data speed. If you're weighing hubs in general rather than for the Air in particular, our [best USB-C hubs guide](best-usb-c-hub-uk.html) sorts them by how many ports you'll actually fill.
 
 ## Top picks
 
