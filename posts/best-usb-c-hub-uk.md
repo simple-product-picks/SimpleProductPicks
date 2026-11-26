@@ -55,7 +55,7 @@ If your desk is really just a monitor, a couple of USB accessories and the lapto
 
 ---
 
-### 3. UGREEN Revodok Pro 210 USB C Docking Station (10-in-1) - Best Premium
+### 3. UGREEN Laptop Docking Station Dual Monitor (10-in-1) - Best Premium
 
 **SPP Score: 9.0 / 10** - A 10-in-1 dock that runs the whole desk. Our pick for maximum capability.
 
@@ -81,11 +81,11 @@ This is where a hub becomes a docking station. Its listing title ends "10-in-1 D
 
 ## Quick verdict
 
-For one monitor, wired internet and a card reader, the **[UGREEN Revodok 7-in-1 USB C Hub with Gigabit Ethernet](https://www.amazon.co.uk/dp/B09XZTG91F?linkCode=ll2&tag=souvlakia-21)** hits the right balance. If your desk is simpler, the **[Anker USB C Hub 5-in-1 with 4K HDMI](https://www.amazon.co.uk/dp/B0BQLLB61B?linkCode=ll2&tag=souvlakia-21)** does the core job with nothing spare. And for two monitors with everything on one dock: **[UGREEN Revodok Pro 210 USB C Docking Station (10-in-1)](https://www.amazon.co.uk/dp/B0BXDQS4BD?linkCode=ll2&tag=souvlakia-21)**.
+For one monitor, wired internet and a card reader, the **[UGREEN Revodok 7-in-1 USB C Hub with Gigabit Ethernet](https://www.amazon.co.uk/dp/B09XZTG91F?linkCode=ll2&tag=souvlakia-21)** hits the right balance. If your desk is simpler, the **[Anker USB C Hub 5-in-1 with 4K HDMI](https://www.amazon.co.uk/dp/B0BQLLB61B?linkCode=ll2&tag=souvlakia-21)** does the core job with nothing spare. And for two monitors with everything on one dock: **[UGREEN Laptop Docking Station Dual Monitor (10-in-1)](https://www.amazon.co.uk/dp/B0BXDQS4BD?linkCode=ll2&tag=souvlakia-21)**.
 
 ## Using a hub with a Steam Deck
 
-Dock a Steam Deck with the Revodok 7-in-1. UGREEN's listing names the Steam Deck among the devices it works with, and it has what a Deck on the telly uses: HDMI out and Ethernet for big downloads; check the listing for the USB ports a wired pad, keyboard or mouse needs. Plug the Deck's own charger, which Valve lists as a "PD3.0 Type C power supply, 45W", into the hub's PD charging port and the hub passes power on to the Deck while it plays. That is the job of USB Power Delivery: "power delivery along with data over a single cable", in the USB-IF's words. Away from the telly, our [Steam Deck power bank guide](best-power-bank-for-steam-deck.html) keeps it going.
+Dock a Steam Deck with the Revodok 7-in-1. UGREEN's listing names the Steam Deck among the devices it works with, and it has what a Deck on the telly uses: HDMI out and Ethernet for big downloads; check the listing for the USB ports a wired pad, keyboard or mouse needs. Plug the Deck's own charger, which Valve lists as a "PD3.0 Type C power supply, 45W", into the hub's PD charging port and the hub passes power on to the Deck while it plays. That is the job of USB Power Delivery: "power delivery along with data over a single cable", in the USB-IF's words. Away from the telly, the Steam Deck question in our [20000mAh power bank guide](best-power-bank-20000mah-uk.html) covers which banks keep it going.
 
 ## Do you need Ethernet or an SD slot on the hub?
 

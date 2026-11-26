@@ -2,7 +2,7 @@
 
 A good docking station turns a laptop into a proper desk setup: one cable in, and your displays, wired network, storage and accessories are all connected. This guide picks the best USB-C docking stations for desks in 2026, from a two-screen dock to a Thunderbolt 4 station.
 
-If you just need a couple of extra ports on the move, a compact hub is the better tool (we compare the two in our [hub vs docking station guide](usb-c-hub-vs-docking-station.html)). But if your laptop lives on a desk with monitors and Ethernet, a dedicated dock is the tidier answer (and if wired networking is the only thing you're missing, a simple [USB-C Ethernet adapter](best-usb-c-ethernet-adapter.html) covers that on its own).
+If you just need a couple of extra ports on the move, a compact hub is the better tool (we compare the two in our [hub vs docking station guide](usb-c-hub-vs-docking-station.html)). But if your laptop lives on a desk with monitors and Ethernet, a dedicated dock is the tidier answer (and if wired networking is the only thing you're missing, a simple [USB-C Ethernet adapter](best-usb-c-ethernet-adapter.html) covers that on its own). If what you're adding is a hard drive or a printer rather than screens, our explainer on [whether you need a powered USB hub](do-you-need-a-powered-usb-hub.html) covers when a hub without its own power runs short.
 
 ## Top picks
 
@@ -34,7 +34,7 @@ Anker's 13-in-1 layout covers a three-screen desk: dual HDMI and a DisplayPort f
 
 ---
 
-### 2. UGREEN Revodok Pro 210 USB C Docking Station (10-in-1) - Best Budget
+### 2. UGREEN Laptop Docking Station Dual Monitor (10-in-1) - Best Budget
 
 **SPP Score: 9.2 / 10** - Dual 4K@60Hz for two monitors. Our value pick.
 
@@ -86,7 +86,7 @@ If your laptop has Thunderbolt, the Revodok Max 213 is the step up. Its Amazon l
 
 ## Quick verdict
 
-For a three-screen desk, the **[Anker Nano Docking Station (13-in-1, Triple Display)](https://www.amazon.co.uk/dp/B0FL83BNR5?linkCode=ll2&tag=souvlakia-21)** is the one to get: triple display support, Ethernet and card slots, up to 100W of laptop charging and a hub for the road. For two monitors and no more, the **[UGREEN Revodok Pro 210 USB C Docking Station (10-in-1)](https://www.amazon.co.uk/dp/B0BXDQS4BD?linkCode=ll2&tag=souvlakia-21)** covers it. And for a Thunderbolt laptop, the **[UGREEN Revodok Max 213 Thunderbolt 4 Dock (13-in-1, 40Gbps)](https://www.amazon.co.uk/dp/B0CM33V233?linkCode=ll2&tag=souvlakia-21)** is the step up.
+For a three-screen desk, the **[Anker Nano Docking Station (13-in-1, Triple Display)](https://www.amazon.co.uk/dp/B0FL83BNR5?linkCode=ll2&tag=souvlakia-21)** is the one to get: triple display support, Ethernet and card slots, up to 100W of laptop charging and a hub for the road. For two monitors and no more, the **[UGREEN Laptop Docking Station Dual Monitor (10-in-1)](https://www.amazon.co.uk/dp/B0BXDQS4BD?linkCode=ll2&tag=souvlakia-21)** covers it. And for a Thunderbolt laptop, the **[UGREEN Revodok Max 213 Thunderbolt 4 Dock (13-in-1, 40Gbps)](https://www.amazon.co.uk/dp/B0CM33V233?linkCode=ll2&tag=souvlakia-21)** is the step up.
 
 ## Docking a Lenovo ThinkPad
 

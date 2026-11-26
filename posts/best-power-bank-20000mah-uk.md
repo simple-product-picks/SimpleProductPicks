@@ -1,6 +1,6 @@
 # Best Power Bank 20000mAh 2026
 
-How much wattage is enough depends on the hungriest device you charge from one USB-C port. A bank that matches that device's own charger rating charges it at full speed, and one below it charges a laptop slower, if at all. So 45W covers phones and tablets on chargers rated 45W or less, 65W covers a laptop on a 65W charger, and a laptop that takes more wants the UGREEN. The INIU Power Bank 20000mAh 65W is our pick of the three, at 20000mAh and 65W in its listing title.
+Our pick is the INIU Power Bank 20000mAh 65W, sold in its listing title as a laptop bank at 65W. For phones and a tablet, the INIU 45W holds the same 20000mAh; for a laptop that takes more than 65W, the UGREEN gives up to 100W from USB-C. The rule behind those three: match the bank to the charger rating of the hungriest device you charge from one port. A bank at that rating charges it at full speed, and one below it charges a laptop slower, if at all.
 
 ## The three side by side
 
@@ -8,9 +8,9 @@ How much wattage is enough depends on the hungriest device you charge from one U
 |---|---|---|---|
 | Capacity | 20,000 mAh | 20,000 mAh | 20,000 mAh |
 | Watt-hours | Not stated in its listing | Not stated in its listing | 74 Wh, our sum (a) |
-| Top output | 65W | 45W USB-C | 145W total, 100W USB-C |
-| Outputs | Not stated in its listing | 2: one USB-C (in and out), one USB-A | 3: built-in USB-C cable, USB-C, USB-A |
-| Built-in cable | Not stated in its listing | No | Yes |
+| Top output | 65W | 45W | 145W total, 100W USB-C |
+| Outputs | Not stated in its listing | Not stated in its listing | 3: built-in USB-C cable, USB-C, USB-A |
+| Built-in cable | Not stated in its listing | Not stated in its listing | Yes |
 | Cabin bag | Carry-on only; check the Wh on the pack (b) | Carry-on only; check the Wh on the pack (b) | Carry-on only; under the FAA's 100 Wh limit (a) |
 
 (a) UGREEN lists the bank's voltage as 3.7 but gives no watt-hour figure, so 74 Wh is our sum, 20000mAh x 3.7V / 1000, and UGREEN itself calls the bank "fine to take on planes".
@@ -27,7 +27,7 @@ Scorecard: Capability 9.8/10 - Versatility 7.6/10 - Build 8.9/10 - Value 8.9/10 
 
 Fit for this guide: This guide asks for 20000mAh in one pack, and INIU sells this one as a laptop bank at 65W.
 
-INIU sells this as its laptop bank, at 65W from 20000mAh.
+It is the middle of the three on output: INIU sells it for laptops at 65W, though its title does not say how much of that a single port gives, so check that figure against your laptop's charger.
 
 **Pros**
 - ✓ 65W in its listing title, which sells it as a "Laptop Power Bank"
@@ -46,21 +46,21 @@ INIU sells this as its laptop bank, at 65W from 20000mAh.
 
 ### 2. INIU Power Bank 20000mAh 45W - Best Budget
 
-**SPP Score: 8.9 / 10** - 20000mAh capacity, 45W USB-C fast charging, USB-C in and out. Our value pick.
+**SPP Score: 8.9 / 10** - 20000mAh capacity and 45W fast charging. Our value pick.
 
 Scorecard: Capability 9.4/10 - Versatility 8.0/10 - Build 8.9/10 - Value 8.9/10 - Fit 8.9/10
 
-Fit for this guide: It holds the same 20000mAh on two ports, and its 45W USB-C output is sized for a phone and a tablet.
+Fit for this guide: Its 45W is sized for a phone and a tablet.
 
-The INIU Power Bank 20000mAh 45W keeps the full 20000mAh on two ports: one USB-C that both charges your devices and refills the bank, and one USB-A for a second device. If phones and a tablet are what you charge, you give up some wattage here rather than capacity.
+It gives up wattage rather than capacity: if phones and a tablet are what you charge, the full 20000mAh is still there.
 
 **Pros**
-- ✓ 45W USB-C, which INIU's listing title calls "Fast Charging"
+- ✓ 45W, which INIU's listing title calls "Fast Charging"
 - ✓ INIU's listing calls it "30% Smaller"
 
 **Cons**
-- ✗ Two outputs, one USB-C and one USB-A, against the UGREEN's three
-- ✗ At 45W, the lowest top output of the three
+- ✗ A laptop on a charger rated above 45W charges slower from it, if at all
+- ✗ Its listing title names no port count, where the UGREEN's names three
 
 **Who it's for:** Phone and tablet users who want the full 20000mAh.
 **Who it's not for:** Owners of a laptop on a charger rated above 45W, whom the UGREEN suits better.
@@ -89,7 +89,7 @@ UGREEN says this bank "Powers laptops with up to 100W via USB-C and 145W total a
 - ✗ Only two of its three outputs take a lead of your choice
 
 **Who it's for:** Owners of a laptop that charges at up to 100W, who want the lead attached.
-**Who it's not for:** Anyone who only charges a phone, which the 45W INIU covers with the same 20000mAh.
+**Who it's not for:** Anyone who only charges a phone, which the 45W INIU covers.
 
 [Check price](https://www.amazon.co.uk/dp/B0DSPVP337?linkCode=ll2&tag=souvlakia-21)
 
@@ -97,7 +97,7 @@ UGREEN says this bank "Powers laptops with up to 100W via USB-C and 145W total a
 
 ## Quick verdict
 
-Laptops on a charger up to 65W: the **[INIU Power Bank 20000mAh 65W](https://www.amazon.co.uk/dp/B0DB89DSHV?linkCode=ll2&tag=souvlakia-21)**, for 20000mAh at 65W. Phones and a tablet only: the **[INIU Power Bank 20000mAh 45W](https://www.amazon.co.uk/dp/B0DCZ82MGG?linkCode=ll2&tag=souvlakia-21)**, the same capacity on two ports. A laptop on a charger above 65W, or a lead that never gets left behind: the **[UGREEN Nexode Power Bank 20000mAh 145W](https://www.amazon.co.uk/dp/B0DSPVP337?linkCode=ll2&tag=souvlakia-21)**.
+Laptops on a charger up to 65W: the **[INIU Power Bank 20000mAh 65W](https://www.amazon.co.uk/dp/B0DB89DSHV?linkCode=ll2&tag=souvlakia-21)**, for 20000mAh at 65W. Phones and a tablet only: the **[INIU Power Bank 20000mAh 45W](https://www.amazon.co.uk/dp/B0DCZ82MGG?linkCode=ll2&tag=souvlakia-21)**, the same capacity at 45W. A laptop on a charger above 65W, or a lead that never gets left behind: the **[UGREEN Nexode Power Bank 20000mAh 145W](https://www.amazon.co.uk/dp/B0DSPVP337?linkCode=ll2&tag=souvlakia-21)**.
 
 ## Charging a laptop over USB-C
 
@@ -121,6 +121,9 @@ With the capacity fixed at 20000mAh, we compared what decides the buy: the USB-C
 
 **Q: How many phone charges do I get from a 20000mAh power bank?**
 A: About four full charges of a 4000mAh phone, not five. UGREEN says the cells "usually sit at 3.7V" while the phone is fed at 5V or more, and Anker gives a phone battery's voltage as 3.87V, so 20000mAh is about 19,100mAh on the phone's terms. Anker puts conversion loss at "typically, 10-15%" and cable loss at "typically around 5%", which leaves about 15,400 to 16,350mAh: 3.9 to 4.1 charges. A 10000mAh bank gives about two.
+
+**Q: Will a 20000mAh power bank charge a Steam Deck?**
+A: Yes, if one USB-C port gives what the Deck's own charger does: Valve lists it as a "PD3.0 Type C power supply, 45W". The UGREEN clears that from USB-C, as the table shows, and its built-in cable means no separate lead to pack. The two INIUs' listing titles give 65W and 45W but name no USB-C port or per-port figure, so check the listing for a USB-C port giving the Deck's 45W.
 
 **Q: Can I take a 20000mAh power bank on a flight?**
 A: Yes, in hand luggage. A 20000mAh bank at 3.7V works out at about 74Wh, inside the FAA's 100Wh per-battery limit for US flights (larger spares, two at most, need airline approval), and both the FAA ("carry-on baggage only") and the UK CAA keep power banks out of the hold. Airlines can be stricter, so check yours; our [power bank flight rules guide](power-bank-flight-rules-uk.html) covers larger packs and using a bank on board, and our [power banks for long flights guide](best-power-bank-for-long-flights.html) picks for cabin use.

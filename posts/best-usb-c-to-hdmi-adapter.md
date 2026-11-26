@@ -56,26 +56,25 @@ The UGREEN USB C to HDMI Adapter is the no-frills option that still covers the s
 
 ---
 
-### 3. Anker USB C Hub 8-in-1 with Ethernet and 10Gbps - Best Premium
+### 3. Anker USB-C Hub 8-in-1 Multiport Ethernet Adapter - Best Premium
 
-**SPP Score: 8.8 / 10** - 4K 60Hz HDMI, Ethernet and 10Gbps USB from one 8-in-1 hub. Our pick for maximum capability.
+**SPP Score: 8.8 / 10** - 4K 60Hz HDMI and Ethernet from one 8-in-1 hub. Our pick for maximum capability.
 
 Scorecard: Capability 9.4/10 - Versatility 9.4/10 - Build 8.9/10 - Value 8.9/10 - Fit 8.0/10
 
-Fit for this guide: HDMI here comes with Ethernet and 10Gbps data that a reader after one screen skips.
+Fit for this guide: HDMI here comes with Ethernet and six more connections that a reader after one screen skips.
 
-The Anker USB C Hub 8-in-1 is for people who want one plug to do everything. Beyond HDMI output, it adds wired Ethernet for a stable network connection and 10Gbps USB data, per its listing title, for large file copies to external drives, all from a single USB-C port. For a home-office or hot-desk setup, this turns a slim laptop into a proper workstation in one connection. More hub options live in our [USB-C hub guide](best-usb-c-hub-uk.html).
+The Anker 8-in-1 is for people who want one plug to do more than reach a screen. Its listing title names a "4K@60Hz HDMI Port" and Ethernet, both from a single USB-C port. More hub options live in our [USB-C hub guide](best-usb-c-hub-uk.html).
 
 **Pros**
-- ✓ An 8-in-1 hub, with HDMI, Ethernet and 10Gbps data in one
-- ✓ 10Gbps data named in its listing title, handy for backing up to an external drive
+- ✓ An 8-in-1 hub, with HDMI and Ethernet in one
 - ✓ Wired Ethernet for a steadier connection than Wi-Fi alone
 
 **Cons**
 - ✗ More capability than you need if you only ever use the HDMI output
 
-**Who it's for:** Home or hybrid workers who want one hub for display, network and storage.
-**Who it's not for:** Travellers who just need a tiny adapter for occasional screen mirroring.
+**Who it's for:** Home or hybrid workers who want one hub for display and network.
+**Who it's not for:** Travellers who only need an adapter for occasional screen mirroring.
 
 [Check price](https://www.amazon.co.uk/dp/B087QZVQJX?linkCode=ll2&tag=souvlakia-21)
 
@@ -83,7 +82,7 @@ The Anker USB C Hub 8-in-1 is for people who want one plug to do everything. Bey
 
 ## Quick verdict
 
-For most people the **[Anker USB-C to HDMI Cable 4K@60Hz (0.9m)](https://www.amazon.co.uk/dp/B0DM9BLJND?linkCode=ll2&tag=souvlakia-21)** is the one to get, pairing the simplest possible direct connection with a smooth 60Hz 4K output. If you want a straightforward, value-focused option, the **[UGREEN USB C to HDMI Adapter 4K@60Hz](https://www.amazon.co.uk/dp/B07X25ZR56?linkCode=ll2&tag=souvlakia-21)** covers the essentials, while the **[Anker USB C Hub 8-in-1 with Ethernet and 10Gbps](https://www.amazon.co.uk/dp/B087QZVQJX?linkCode=ll2&tag=souvlakia-21)** is the choice when you want display, networking and storage from one hub.
+For most people the **[Anker USB-C to HDMI Cable 4K@60Hz (0.9m)](https://www.amazon.co.uk/dp/B0DM9BLJND?linkCode=ll2&tag=souvlakia-21)** is the one to get, pairing the simplest possible direct connection with a smooth 60Hz 4K output. If you want a straightforward, value-focused option, the **[UGREEN USB C to HDMI Adapter 4K@60Hz](https://www.amazon.co.uk/dp/B07X25ZR56?linkCode=ll2&tag=souvlakia-21)** covers the essentials, while the **[Anker USB-C Hub 8-in-1 Multiport Ethernet Adapter](https://www.amazon.co.uk/dp/B087QZVQJX?linkCode=ll2&tag=souvlakia-21)** is the choice when you want display and networking from one hub.
 
 ## How we chose
 
