@@ -6,7 +6,7 @@ The USB-C plug is a shape, not a promise. The same oval connector sits on the en
 
 ## The three points that all have to agree
 
-For a picture to reach the screen, the video path has to be supported in three separate places: the port on the laptop, the cable in between, and the input on the monitor. Miss any one of them and the screen stays dark. Writing about a MacBook, BenQ says "both the MacBook and the monitor must support DP Alt Mode" (DisplayPort Alt Mode being the arrangement that lets a USB-C connector carry a DisplayPort video signal), and the same holds for any laptop. It also cautions that "not all USB-C ports support DP Alt Mode, and many brands don't clearly label whether they do," so the first thing worth checking is the laptop itself, not the cable: a port that charges a phone perfectly well can still be, as BenQ puts it, "data-only."
+For a picture to reach the screen, the video path has to be supported in three separate places: the port on the laptop, the cable in between, and the input on the monitor. Miss any one of them and the screen stays dark. Writing about a MacBook, BenQ says "both the MacBook and the monitor must support DP Alt Mode" (DisplayPort Alt Mode being the arrangement that lets a USB-C connector carry a DisplayPort video signal), and the same holds for any laptop. It also cautions that "not all USB-C ports support DP Alt Mode, and many brands don't clearly label whether they do," so the first thing worth checking is the laptop itself, not the cable: a port that copies files perfectly well can still have no video output, because, as BenQ puts it, some are "data-only."
 
 ## Reading the cable's own label
 
@@ -14,7 +14,7 @@ Assuming the laptop and monitor can both do it, the cable is the part people get
 
 ## When a monitor "won't detect the laptop"
 
-This is where the theory earns its keep, because a very common cause of a USB-C monitor reading "no signal" is also the cheapest to fix: the wrong cable. If the laptop charges from the lead but no picture appears, that on its own tells you power is getting through and video isn't, which points at a charge-only cable rather than a broken port or a faulty screen. The reliable test is to try a cable you know carries video, plugged straight from the laptop to the monitor with no dock, hub or adapter in the way, since each of those is another link in the chain that has to support the video path. Charging proves the power lines work; it says nothing at all about whether the display lines are even there.
+This is where the theory earns its keep, because a very common cause of a USB-C monitor reading "no signal" is also the cheapest to fix: the wrong cable. If the laptop charges from the lead but no picture appears, that on its own tells you power is getting through and video isn't, which points at a charge-only cable, or a laptop port without DP Alt Mode, rather than a broken port or a faulty screen. The reliable test is to try a cable you know carries video, plugged straight from the laptop to the monitor with no dock, hub or adapter in the way, since each of those is another link in the chain that has to support the video path. Charging proves the power lines work; it says nothing at all about whether the display lines are even there.
 
 ## Which cable to reach for
 

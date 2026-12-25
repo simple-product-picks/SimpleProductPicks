@@ -10,9 +10,9 @@ Plenty of kit still charges over Lightning: an iPhone 14 or earlier, a Lightning
 
 Scorecard: Capability 8.0/10 - Versatility 7.6/10 - Build 9.4/10 - Value 8.9/10 - Fit 9.8/10
 
-Fit for this guide: The 2m length most people reach for, MFi certified and braided, makes this the cable most iPhone owners should buy.
+Fit for this guide: At 2m, MFi certified and braided, this is the cable to get for a Lightning iPhone.
 
-If you only buy one Lightning lead, make it this one. It's MFi certified, so your iPhone treats it as a cable it trusts, and the braided jacket takes the daily bending right at the Lightning plug, the spot where a plain moulded lead usually frays first. The 2m length is the reason it tops the list: it reaches from a wall socket to a sofa or a bedside shelf without you having to charge perched next to the plug. It pairs with any USB-C plug you already own, and if you need one, our [iPhone charger guide](best-charger-for-iphone-17-uk.html) covers the plug half of the job. Data runs at USB 2.0 speeds, which is all Lightning ever offered, so it's built for charging and the occasional sync rather than shifting large video files. Apple says fast charging an older iPhone needs both a USB-C to Lightning cable and an 18W or higher USB-C adapter, and a 20W or higher adapter for the iPhone 12 and later.
+If you only buy one Lightning lead, make it this one. It's MFi certified, so your iPhone treats it as a cable it trusts, and the braided jacket takes the daily bending right at the Lightning plug, the spot where a plain moulded lead usually frays first. The 2m length is the reason it tops the list: it reaches from a wall socket to a sofa or a bedside shelf without you having to charge perched next to the plug. It pairs with any USB-C plug you already own, and if you need one, our [iPhone charger guide](best-charger-for-iphone-17-uk.html) covers the plug half of the job. Data runs at USB 2.0 speeds, which is all any Lightning iPhone offers, so it's built for charging and the occasional sync rather than shifting large video files. Apple says fast charging an older iPhone needs both a USB-C to Lightning cable and an 18W or higher USB-C adapter; it tested the iPhone 12 to iPhone 14 with a 20W one.
 
 **Pros**
 - ✓ MFi certified, so your iPhone accepts it without the accessory warning that uncertified cables can trigger
@@ -21,7 +21,7 @@ If you only buy one Lightning lead, make it this one. It's MFi certified, so you
 
 **Cons**
 - ✗ Data moves at USB 2.0 speeds, so it's for charging and simple syncing, not fast file transfer
-- ✗ You still need your own USB-C plug, and Apple says it must be 20W or higher to fast charge a recent iPhone
+- ✗ You still need your own USB-C plug, and Apple says it must be 18W or higher to fast charge a Lightning iPhone
 
 **Who it's for:** Anyone with a Lightning iPhone, AirPods case or older iPad who wants one dependable cable long enough to use from the sofa.
 **Who it's not for:** People who have fully moved to USB-C devices and need a USB-C to USB-C lead instead.
@@ -70,7 +70,7 @@ Certification comes first. Apple recommends only using accessories that carry th
 A: Yes, if you are charging an iPhone 14 or earlier, a Lightning AirPods case, or an older iPad or accessory that still uses a Lightning port. The iPhone 15 and later switched to USB-C and use a USB-C to USB-C cable instead.
 
 **Q: Does an MFi cable charge my iPhone faster?**
-A: Not on its own. Apple says fast charging an older iPhone needs both a USB-C to Lightning cable and an 18W or higher USB-C adapter, and a 20W or higher adapter for the iPhone 12 and later. The cable is one half of the job, the plug is the other.
+A: Not on its own. Apple says fast charging an older iPhone needs both a USB-C to Lightning cable and an 18W or higher USB-C adapter; it tested the iPhone 12 to iPhone 14 with a 20W one. The cable is one half of the job, the plug is the other.
 
 **Q: Why does my iPhone say "accessory may not be supported"?**
 A: Apple says that alert can appear when an accessory is damaged, is not Apple certified, or when the port is dirty or damaged. Using an MFi certified cable removes the certification as a cause, so it is the safest place to start.

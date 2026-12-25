@@ -14,7 +14,7 @@ Scorecard: Capability 9.8/10 - Versatility 9.8/10 - Build 8.5/10 - Value 8.9/10 
 
 Fit for this guide: This page asks which camp suits your desk, and a 10-in-1 dock with dual 4K@60Hz is the dock answer.
 
-What keeps it off a 10: Its listing gives no data speed, so it is not the pick we can point at fast external SSDs.
+What keeps it off a 10: Its USB data ports run at 5Gbps, so the fastest external SSDs will be held back.
 
 This UGREEN dock leans into the docking-station side: its listing gives dual 4K@60Hz from a 10-in-1 layout, and two 4K@60Hz screens are something neither hub here offers. If that is on your list, you've already answered the hub-or-dock question. A 10-in-1 layout covers the common home and office needs from one cable.
 
@@ -48,7 +48,7 @@ This 7-in-1 Anker is the hub camp's best case: the everyday essentials through o
 - ✓ Seven connections from one laptop port
 
 **Cons**
-- ✗ Its listing names no Ethernet, so wired networking means the 8-in-1 below
+- ✗ No Ethernet, so wired networking means the 8-in-1 below
 - ✗ Single HDMI limits multi-monitor setups
 
 **Who it's for:** Hybrid workers and students who want one tidy hub for a monitor and peripherals.

@@ -2,7 +2,7 @@
 
 ## PPS is part of PD, not a rival to it
 
-The usual way these two get explained is also the most misleading: as two competing charging standards you have to choose between. PPS, short for Programmable Power Supply, is an optional feature defined inside USB Power Delivery itself. A charger that lists PPS is a PD charger that happens to support one extra mode, so every PPS charger is also a PD charger, while most PD chargers never do the PPS part at all.
+The usual way these two get explained is also the most misleading: as two competing charging standards you have to choose between. PPS, short for Programmable Power Supply, is an optional feature defined inside USB Power Delivery itself. A charger that lists PPS is a PD charger that happens to support one extra mode, so every PPS charger is also a PD charger, while plenty of PD chargers leave the PPS part out.
 
 That one fact clears up most of the confusion. You are never really choosing PD or PPS. You are choosing a PD charger, and then checking whether it also does the extra trick that a handful of phones want.
 
@@ -22,7 +22,7 @@ The reason a phone maker cares is precision. A battery's ideal charging voltage 
 
 For most people, PPS only earns its place if they own a phone that uses it, and the clearest example is Samsung. Android Authority describes Samsung's Super Fast Charging as "based on the newer USB PD Programmable Power Supply (PPS) standard", and notes that without it "a standard USB PD charger will be capped at 18W" whatever the phone can otherwise manage. So on a Galaxy, whenever it charges faster than a plain PD charger allows, it is PPS the phone is reaching for.
 
-Google's Pixel phones sit in the same camp. Google's support page tells Pixel owners to use "any Programmable Power Supply (PPS) power adapter rated for 30W or more" for fast charging, and treats an ordinary "USB Power Delivery (PD) adapter rated for 15W or more" as the slower fallback. Apple's iPhones are the notable absence from this list: neither Samsung's PPS requirement nor Google's applies to them, so our [iPhone charger guide](best-charger-for-iphone-17-uk.html) never goes looking for PPS at all.
+Google's Pixel phones sit in the same camp. Google's support page tells Pixel owners to use "any Programmable Power Supply (PPS) power adapter rated for 30W or more" for fast charging, and treats "other USB Power Delivery (PD) adapters rated for 15W or more" as the slower fallback. Apple's iPhones are the notable absence from this list: neither Samsung's PPS requirement nor Google's applies to them, so our [iPhone charger guide](best-charger-for-iphone-17-uk.html) never goes looking for PPS at all.
 
 ## What it means when you are buying a charger
 
@@ -36,7 +36,7 @@ For everyone else, PPS is a nice-to-have rather than a must, and plain wattage s
 A: It is not really a fair comparison, because PPS is a part of PD, not an alternative to it. A PPS charger is a PD charger with one extra mode. The honest question is not "PD or PPS" but "does this PD charger also support PPS", and that only matters if your phone asks for it.
 
 **Q: Do I actually need a PPS charger?**
-A: Only if you have a phone that uses PPS for its fastest charging, which today mainly means recent Samsung Galaxy and Google Pixel models. Android Authority notes a Samsung phone drops to a capped speed on a plain PD charger, and Google steers Pixel owners to a PPS adapter for full speed. If you have neither, an ordinary PD charger of the right wattage is all you need.
+A: Only if you have a phone that uses PPS for its fastest charging, which today mainly means recent Samsung Galaxy and Google Pixel models. Android Authority notes a Samsung phone drops to a capped speed on a plain PD charger, and Google steers Pixel owners to a PPS adapter for full speed. If you have neither, an ordinary PD charger of the right wattage is usually all you need. The iPhone 18 Pro models are one exception: for their fastest charge Apple asks for a 60W-capable adapter with a different PD feature, Adjustable Voltage Supply (AVS).
 
 **Q: Will a PPS charger still charge a phone that does not use PPS?**
 A: Yes. Because a PPS charger is a PD charger underneath, it falls back to the normal fixed voltages for any device that never requests the programmable mode, iPhones included. Buying PPS never costs you compatibility, it just adds a feature some phones will use and others will ignore.

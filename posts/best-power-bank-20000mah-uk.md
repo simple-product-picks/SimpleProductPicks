@@ -7,10 +7,10 @@ Our pick is the INIU Power Bank 20000mAh 65W, sold in its listing title as a lap
 | | INIU 65W | INIU 45W | UGREEN 145W |
 |---|---|---|---|
 | Capacity | 20,000 mAh | 20,000 mAh | 20,000 mAh |
-| Watt-hours | Not stated in its listing | Not stated in its listing | 74 Wh, our sum (a) |
+| Watt-hours | Not stated in its listing title | Not stated in its listing title | 74 Wh, our sum (a) |
 | Top output | 65W | 45W | 145W total, 100W USB-C |
-| Outputs | Not stated in its listing | Not stated in its listing | 3: built-in USB-C cable, USB-C, USB-A |
-| Built-in cable | Not stated in its listing | Not stated in its listing | Yes |
+| Outputs | USB-C; how many is not stated in its listing title | Built-in USB-C cable; other ports not stated in its listing title | 3: built-in USB-C cable, USB-C, USB-A |
+| Built-in cable | Not stated in its listing title | Yes, USB-C | Yes |
 | Cabin bag | Carry-on only; check the Wh on the pack (b) | Carry-on only; check the Wh on the pack (b) | Carry-on only; under the FAA's 100 Wh limit (a) |
 
 (a) UGREEN lists the bank's voltage as 3.7 but gives no watt-hour figure, so 74 Wh is our sum, 20000mAh x 3.7V / 1000, and UGREEN itself calls the bank "fine to take on planes".
@@ -35,7 +35,7 @@ It is the middle of the three on output: INIU sells it for laptops at 65W, thoug
 
 **Cons**
 - ✗ Below the UGREEN's 100W USB-C, so a laptop on a charger above 65W tops up slower
-- ✗ Its listing states no port layout or watt-hours, so check the label on the pack before you fly
+- ✗ Its listing title gives no watt-hours, so check the label on the pack before you fly
 
 **Who it's for:** Anyone who wants one 20000mAh pack at 65W for a phone, a tablet or a laptop.
 **Who it's not for:** Anyone whose laptop takes more than 65W, who should look at the UGREEN.
@@ -71,9 +71,9 @@ It gives up wattage rather than capacity: if phones and a tablet are what you ch
 
 ### 3. UGREEN Nexode Power Bank 20000mAh 145W - Best Premium
 
-**SPP Score: 8.5 / 10** - 20000mAh capacity, 145W output, built-in USB-C cable and three-port output. Our pick for maximum capability.
+**SPP Score: 8.6 / 10** - 20000mAh capacity, 145W output, built-in USB-C cable and three-port output. Our pick for maximum capability.
 
-Scorecard: Capability 9.8/10 - Versatility 7.1/10 - Build 8.5/10 - Value 8.9/10 - Fit 8.0/10
+Scorecard: Capability 9.8/10 - Versatility 8.0/10 - Build 8.5/10 - Value 8.9/10 - Fit 8.0/10
 
 Fit for this guide: 145W output and a built-in cable go past what a general 20000mAh guide asks, suiting laptop users.
 
@@ -97,7 +97,7 @@ UGREEN says this bank "Powers laptops with up to 100W via USB-C and 145W total a
 
 ## Quick verdict
 
-Laptops on a charger up to 65W: the **[INIU Power Bank 20000mAh 65W](https://www.amazon.co.uk/dp/B0DB89DSHV?linkCode=ll2&tag=souvlakia-21)**, for 20000mAh at 65W. Phones and a tablet only: the **[INIU Power Bank 20000mAh 45W](https://www.amazon.co.uk/dp/B0DCZ82MGG?linkCode=ll2&tag=souvlakia-21)**, the same capacity at 45W. A laptop on a charger above 65W, or a lead that never gets left behind: the **[UGREEN Nexode Power Bank 20000mAh 145W](https://www.amazon.co.uk/dp/B0DSPVP337?linkCode=ll2&tag=souvlakia-21)**.
+Laptops on a charger up to 65W, if the listing confirms one USB-C port gives what yours needs: the **[INIU Power Bank 20000mAh 65W](https://www.amazon.co.uk/dp/B0DB89DSHV?linkCode=ll2&tag=souvlakia-21)**, for 20000mAh at 65W. Phones and a tablet only: the **[INIU Power Bank 20000mAh 45W](https://www.amazon.co.uk/dp/B0DCZ82MGG?linkCode=ll2&tag=souvlakia-21)**, the same capacity at 45W. A laptop on a charger above 65W: the **[UGREEN Nexode Power Bank 20000mAh 145W](https://www.amazon.co.uk/dp/B0DSPVP337?linkCode=ll2&tag=souvlakia-21)**.
 
 ## Charging a laptop over USB-C
 
@@ -120,10 +120,10 @@ With the capacity fixed at 20000mAh, we compared what decides the buy: the USB-C
 ## FAQ
 
 **Q: How many phone charges do I get from a 20000mAh power bank?**
-A: About four full charges of a 4000mAh phone, not five. UGREEN says the cells "usually sit at 3.7V" while the phone is fed at 5V or more, and Anker gives a phone battery's voltage as 3.87V, so 20000mAh is about 19,100mAh on the phone's terms. Anker puts conversion loss at "typically, 10-15%" and cable loss at "typically around 5%", which leaves about 15,400 to 16,350mAh: 3.9 to 4.1 charges. A 10000mAh bank gives about two.
+A: About three to four full charges of a 4000mAh phone, not five. UGREEN says the cells "usually sit at 3.7V" while the phone is fed at 5V or more, and Anker gives a phone battery's voltage as 3.87V, so 20000mAh is about 19,100mAh on the phone's terms. Anker puts conversion loss at "typically, 10-15%" and cable loss at "typically around 5%", which leaves about 15,400 to 16,350mAh: 3.9 to 4.1 charges at best. The rule of thumb on Anker's 25,000mAh bank page is harsher, capacity x 0.65, which gives about 3.3. A 10000mAh bank gives half as many.
 
 **Q: Will a 20000mAh power bank charge a Steam Deck?**
-A: Yes, if one USB-C port gives what the Deck's own charger does: Valve lists it as a "PD3.0 Type C power supply, 45W". The UGREEN clears that from USB-C, as the table shows, and its built-in cable means no separate lead to pack. The two INIUs' listing titles give 65W and 45W but name no USB-C port or per-port figure, so check the listing for a USB-C port giving the Deck's 45W.
+A: Yes, if one USB-C port gives what the Deck's own charger does: Valve lists it as a "PD3.0 Type C power supply, 45W". The UGREEN clears that from USB-C, as the table shows, and its built-in cable means no separate lead to pack. The two INIUs charge over USB-C and are sold at 65W and 45W, but their listing titles give no per-port figure, so check that one USB-C output gives the Deck's 45W.
 
 **Q: Can I take a 20000mAh power bank on a flight?**
 A: Yes, in hand luggage. A 20000mAh bank at 3.7V works out at about 74Wh, inside the FAA's 100Wh per-battery limit for US flights (larger spares, two at most, need airline approval), and both the FAA ("carry-on baggage only") and the UK CAA keep power banks out of the hold. Airlines can be stricter, so check yours; our [power bank flight rules guide](power-bank-flight-rules-uk.html) covers larger packs and using a bank on board, and our [power banks for long flights guide](best-power-bank-for-long-flights.html) picks for cabin use.

@@ -19,7 +19,7 @@ UGREEN rates this reader to 312MB/s, the UHS-II figure the SD Association quotes
 - ✓ Maker-rated to 312MB/s, the UHS-II bus figure, so UHS-II cards clear the UHS-I ceiling
 
 **Cons**
-- ✗ 312MB/s is the UHS-II bus maximum, a ceiling rather than a measured copy speed, and only UHS-II cards reach it
+- ✗ 312MB/s is the UHS-II bus maximum, a ceiling rather than a measured copy speed, and it needs a UHS-II card and a fast USB port. Apple lists the iPhone 15 and the iPad (A16) at USB 2, up to 480Mb/s, which is 60MB/s at most
 - ✗ Its listing names an SD card reader; the BENFEI below reads more formats, CompactFlash included
 
 **Who it's for:** Anyone emptying SD cards onto a phone, tablet or laptop who wants speed and a charge at the same time.
@@ -60,12 +60,12 @@ For most people the **[UGREEN SD Card Reader USB-C Magnetic 100W PD 312MB/s](htt
 
 ## How we chose
 
-We read each maker's listing for the card formats, ports and speeds quoted here, and the SD Association's own pages for the bus limits. We ranked on the cards a reader takes, whether it can keep a phone or iPad powered as it reads, and whether it supports UHS-II. We haven't timed these readers, so no transfer time appears here that a maker hasn't stated. Placement is never paid for, and every link goes to the reader's own Amazon page so you can check the card formats before you buy.
+We read each maker's listing for the card formats, ports and speeds quoted here, and the SD Association's own pages for the bus limits. We ranked on the cards a reader takes, whether it can keep a phone or iPad powered as it reads, and whether it supports UHS-II. We haven't timed these readers, so no transfer time appears here that a maker hasn't stated. Placement is never paid for, and the links open Amazon so you can check the card formats before you buy.
 
 ## FAQ
 
 **Q: Why is my SD card copy so slow?**
-A: The SD Association puts UHS-I at up to 104MB/s and UHS-II at up to 312MB/s, so a UHS-I card stays under 104MB/s in any reader.
+A: The SD Association puts UHS-I at up to 104MB/s and UHS-II at up to 312MB/s, so a UHS-I card normally stays under 104MB/s. Some makers go past that with their own technology: SanDisk quotes up to 200MB/s for its Extreme PRO UHS-I cards, but only with a compatible reader.
 
 **Q: Will these work with an iPhone or iPad?**
 A: BENFEI's listing names the iPhone 15 series. The UGREEN reader's title names no phone or tablet, so check its listing for your device first. For what an iPad does with the card once it is connected, the Files app versus the Photos Import screen and the formats it will read, see [Can you use an SD card on an iPad?](can-you-use-an-sd-card-on-ipad.html).

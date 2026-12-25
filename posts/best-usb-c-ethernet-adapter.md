@@ -68,7 +68,7 @@ This UGREEN steps up to 5Gbps, and only the two cases in the speed section below
 - ✓ 5Gbps, the highest wired ceiling of the three
 
 **Cons**
-- ✗ If anything in the chain stops at 2.5G, it's no quicker than the 2.5G pick
+- ✗ For full speed it needs a 10Gbps USB-C port (USB 3.2 Gen 2 or faster): a 5Gbps port loses some of its speed to USB overhead, so it can't pass a full 5Gbps. And if anything in the chain stops at 2.5G, it's no quicker than the 2.5G pick
 
 **Who it's for:** Laptop users who want the most wired throughput they can get.
 **Who it's not for:** Anyone whose router tops out at Gigabit, where the extra speed has nowhere to go.
@@ -87,7 +87,7 @@ No. Retailers and manufacturers use all three names for the same thing: a small 
 
 ## Gigabit, 2.5G or 5G: which speed do you actually need?
 
-Match the adapter to the slowest link in your chain, not the fastest number on the box. Ofcom puts the average UK home download at 285 Mbit/s in 2025, up from 223 Mbit/s in 2024: well under Gigabit's 1000 Mbit/s. On a line like that a Gigabit adapter carries everything the line has, and a 2.5G or 5G model gains you nothing on downloads, although wired still beats Wi-Fi for stability on video calls and gaming. The faster classes earn their keep in two cases: a full-fibre multi-gigabit package, or moving large files between machines on your own network through a 2.5G router or switch. If you're not sure, check your router: if its LAN ports are labelled 1G or 10/100/1000, a Gigabit adapter is all it can use.
+Match the adapter to the slowest link in your chain, not the fastest number on the box. Ofcom puts the average maximum download speed of UK broadband lines at 285 Mbit/s in 2025, up from 223 Mbit/s in 2024: well under Gigabit's 1000 Mbit/s. On a line like that a Gigabit adapter carries everything the line has, and a 2.5G or 5G model gains you nothing on downloads, although wired still beats Wi-Fi for stability on video calls and gaming. The faster classes earn their keep in two cases: a full-fibre multi-gigabit package, or moving large files between machines on your own network through a 2.5G router or switch. If you're not sure, check your router: if its LAN ports are labelled 1G or 10/100/1000, a Gigabit adapter is all it can use.
 
 ## Ethernet to USB-C: how to connect it
 

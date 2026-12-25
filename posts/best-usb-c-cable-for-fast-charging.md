@@ -12,7 +12,7 @@ Scorecard: Capability 8.5/10 - Versatility 7.6/10 - Build 8.9/10 - Value 8.9/10 
 
 Fit for this guide: Fast charging is the brief, and 100W braided cables in a two-pack cover phones, tablets and many laptops.
 
-The UGREEN USB C to USB C Cable 100W hits the sweet spot for most people: 100W of USB Power Delivery is enough to fast-charge phones, tablets, and even many USB-C laptops over a single cable. The braided jacket resists fraying and kinking far better than plain rubber sleeving, which is the part that usually fails first. It comes as a 2-pack, and the generous 2m length gives you room to reach a socket without stretching the lead. If you need a charger that can actually use that headroom, our [100W GaN charger guide](best-100w-gan-charger-uk.html) covers that side.
+The UGREEN USB C to USB C Cable 100W hits the sweet spot for most people: 100W of USB Power Delivery is enough to fast-charge phones, tablets, and even many USB-C laptops over a single cable. The braided jacket helps the lead resist fraying and kinking. It comes as a 2-pack, and the generous 2m length gives you room to reach a socket without stretching the lead. If you need a charger that can actually use that headroom, our [100W GaN charger guide](best-100w-gan-charger-uk.html) covers that side.
 
 **Pros**
 - ✓ 100W Power Delivery handles phones, tablets and many USB-C laptops from one cable
@@ -32,24 +32,24 @@ The UGREEN USB C to USB C Cable 100W hits the sweet spot for most people: 100W o
 
 ### 2. Anker USB C to USB C Cable 100W (1.8m Braided) - Best Budget
 
-**SPP Score: 8.7 / 10** - 100W charging with USB-IF certification and a double-braided nylon jacket. Our value pick.
+**SPP Score: 8.7 / 10** - 100W charging and a braided nylon jacket. Our value pick.
 
 Scorecard: Capability 8.5/10 - Versatility 7.6/10 - Build 9.8/10 - Value 8.9/10 - Fit 8.9/10
 
-Fit for this guide: USB-IF certified 100W charging in double-braided nylon covers a phone and tablet without paying for extras.
+Fit for this guide: 100W charging in braided nylon covers a phone and tablet without paying for extras.
 
-The Anker USB C to USB C Cable 100W is the value buy that doesn't skimp on the essentials. Its 100W Power Delivery rating is plenty for fast-charging phones and most tablets, and it carries enough headroom for many USB-C laptops too. It's USB-IF certified, which means the cable has been tested against the official USB standard, and the 1.8m double-braided nylon jacket adds the durability that matters for a cable you plug in every day. Data transfer runs at USB 2.0 speeds.
+The Anker USB C to USB C Cable 100W is the value buy that doesn't skimp on the essentials. Its 100W Power Delivery rating is plenty for fast-charging phones and most tablets, and it carries enough headroom for many USB-C laptops too. Anker gives it a 12,000-bend lifespan, and the 1.8m braided nylon jacket adds the durability that matters for a cable you plug in every day. Data transfer runs at USB 2.0 speeds.
 
 **Pros**
 - ✓ 100W Power Delivery fast-charges phones, tablets and many laptops
-- ✓ USB-IF certified against the official USB standard
-- ✓ 1.8m double-braided nylon sleeve built for daily handling
+- ✓ 12,000-bend lifespan, per Anker
+- ✓ 1.8m braided nylon sleeve built for daily handling
 
 **Cons**
 - ✗ USB 2.0 data speeds, so not the pick for fast file transfers
 - ✗ 100W is its ceiling, so it cannot carry the 140W-and-up charge an EPR laptop asks for
 
-**Who it's for:** Phone and tablet owners who want fast, certified charging in a tough braided lead without paying for extras.
+**Who it's for:** Phone and tablet owners who want fast charging in a tough braided lead without paying for extras.
 **Who it's not for:** People who need high-speed data transfer over the same cable.
 
 [Check price](https://www.amazon.co.uk/dp/B09LPXJ3RX?linkCode=ll2&tag=souvlakia-21)
@@ -64,7 +64,7 @@ Scorecard: Capability 9.8/10 - Versatility 7.6/10 - Build 9.8/10 - Value 8.9/10 
 
 Fit for this guide: 240W suits power users with high-wattage laptops or EPR-capable gear, more headroom than fast charging needs.
 
-The Anker Prime USB C to USB C Cable 240W is what you buy when the laptop, not the phone, is the demanding one. Anker rates it at 240W, which puts it in the Extended Power Range (EPR) class of USB Power Delivery, which gives it the headroom to fast-charge high-wattage laptops, docks and accessories that would max out lesser cables. The upcycled-braided nylon jacket is rated for high bend durability, keeping it tough enough for travel and constant plugging and unplugging.
+The Anker Prime USB C to USB C Cable 240W is what you buy when the laptop, not the phone, is the demanding one. Anker rates it at 240W, which puts it in the Extended Power Range (EPR) class of USB Power Delivery, which gives it the headroom to fast-charge high-wattage laptops that would max out lesser cables. It is a charging lead, not a dock cable: data runs at USB 2.0 and it does not carry video. The upcycled-braided nylon jacket is rated for high bend durability, keeping it tough enough for travel and constant plugging and unplugging.
 
 **Pros**
 - ✓ 240W rating supports high-wattage laptops and the latest USB-PD EPR devices
@@ -84,7 +84,7 @@ The Anker Prime USB C to USB C Cable 240W is what you buy when the laptop, not t
 
 ## Quick verdict
 
-For most people the **[UGREEN USB C to USB C Cable 100W (2-Pack, 2m)](https://www.amazon.co.uk/dp/B08D6NCQ1Z?linkCode=ll2&tag=souvlakia-21)** is the set to get, since 100W covers phones, tablets and the majority of USB-C laptops from durable 2m leads, and you get a spare in the box. If you want the value option in a single certified lead, the **[Anker USB C to USB C Cable 100W (1.8m Braided)](https://www.amazon.co.uk/dp/B09LPXJ3RX?linkCode=ll2&tag=souvlakia-21)** covers the essentials nicely. Step up to the **[Anker Prime USB C to USB C Cable 240W (0.9m)](https://www.amazon.co.uk/dp/B0DCF9FZZ3?linkCode=ll2&tag=souvlakia-21)** only if you run high-wattage, EPR-capable gear.
+For most people the **[UGREEN USB C to USB C Cable 100W (2-Pack, 2m)](https://www.amazon.co.uk/dp/B08D6NCQ1Z?linkCode=ll2&tag=souvlakia-21)** is the set to get, since 100W covers phones, tablets and many USB-C laptops from durable 2m leads, and you get a spare in the box. If you want the value option in a single lead, the **[Anker USB C to USB C Cable 100W (1.8m Braided)](https://www.amazon.co.uk/dp/B09LPXJ3RX?linkCode=ll2&tag=souvlakia-21)** covers the essentials nicely. Step up to the **[Anker Prime USB C to USB C Cable 240W (0.9m)](https://www.amazon.co.uk/dp/B0DCF9FZZ3?linkCode=ll2&tag=souvlakia-21)** only if you run high-wattage, EPR-capable gear.
 
 ## How we chose
 
@@ -99,7 +99,7 @@ A: Not on its own. Charging speed is set by the lowest common limit between your
 A: The braided sleeve protects the cable against fraying, kinking and wear at the stress points near the connectors, which is where plain cables tend to fail first, so it generally lasts longer in daily use.
 
 **Q: Will these cables work with my laptop as well as my phone?**
-A: USB-C Power Delivery cables are designed to charge a wide range of devices, but a laptop that draws a lot of power needs a cable rated high enough for it, which is why all three picks here can handle laptops, with the 240W option best for the most demanding kit.
+A: USB-C Power Delivery cables are designed to charge a wide range of devices, but a laptop that draws a lot of power needs a cable rated high enough for it. All three picks here carry at least 100W, and a laptop that charges at more than that needs the 240W one for full speed.
 
 ---
 

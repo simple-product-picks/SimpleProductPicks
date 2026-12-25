@@ -2,7 +2,7 @@
 
 ## Over 100Wh: the airline's approval
 
-Between 100Wh and 160Wh, the CAA's "approval from the operator" means your airline's say-so. Ask the airline you're booked with (easyJet, Ryanair, British Airways or Jet2, for instance) before you pack a bank that size. A bank over 160Wh falls outside both of the CAA's allowances.
+Between 100Wh and 160Wh, the CAA's "approval from the operator" means your airline's say-so. Ask the airline you're booked with before you pack a bank that size, because some say no: Ryanair's limit is 100Wh per bank, with no larger size allowed. A bank over 160Wh falls outside both of the CAA's allowances.
 
 ## Working out your bank's watt-hours
 
@@ -14,7 +14,7 @@ The 27 March 2026 changes also cover use in flight. Besides the recharging ban, 
 
 ## Never in the hold, and protect the terminals
 
-If your cabin bag has to go into the hold at boarding, take the bank out and keep it with you. For loose spare batteries the CAA adds one more step: each must be "individually protected so as to prevent short circuits", either "by placement in original retail packaging" or "by taping over exposed terminals or placing each battery in a separate plastic bag or protective pouch".
+If your cabin bag has to go into the hold at boarding, take the bank out and keep it with you. The CAA also says a power bank "must be individually protected when not in use". For loose spare batteries it spells out how: each must be "individually protected so as to prevent short circuits", either "by placement in original retail packaging" or "by taping over exposed terminals or placing each battery in a separate plastic bag or protective pouch".
 
 ## Choosing a bank for the trip
 
