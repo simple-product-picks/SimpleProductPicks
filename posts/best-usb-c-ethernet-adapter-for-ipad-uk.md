@@ -68,7 +68,7 @@ Both picks are gigabit. The faster 2.5G and 5G classes suit machines that move l
 
 ## What if you need to charge the iPad at the same time?
 
-A USB-C iPad has a single port, so an Ethernet adapter takes the socket you'd otherwise charge from. That's fine for a quick sync or a call, but for a long session at a desk you want a USB-C hub that adds Ethernet alongside a charging input. Our [USB-C hub guide](best-usb-c-hub-uk.html) says which picks carry an Ethernet socket.
+A USB-C iPad has a single port, so an Ethernet adapter takes the socket you'd otherwise charge from. That's fine for a quick sync or a call, but for a long session at a desk you want a USB-C hub that adds Ethernet alongside a charging input. Our [MacBook Air M1 hub guide](best-usb-c-hub-for-macbook-air-m1.html) has an 8-in-1 whose listing title names Ethernet, though not a charging input, so check the listing for that.
 
 ## How to connect an Ethernet cable to an iPad
 

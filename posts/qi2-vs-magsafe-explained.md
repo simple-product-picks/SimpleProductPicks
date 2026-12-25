@@ -24,7 +24,7 @@ With speed settled, what's left is fit: which phones each one actually grips.
 
 Here MagSafe is the narrower of the two. It works fully on an iPhone, and Apple's own cases and mounts are built around that exact fit, so accessories that match it are easy to find. Rest a MagSafe charger against an Android phone with no magnets of its own, though, and it drops back to ordinary, slower Qi with nothing holding it in place.
 
-Qi2 casts wider. It brings the magnetic snap to any phone built to the standard, and it works on an iPhone just as happily. Very few Android phones actually carry the ring: Google lists its Pixelsnap magnetic accessories for the Pixel 10 and Pixel 11 ranges, and its advice there is that the magnetic attachment and wireless charging work best with no case, or with a case designed for Qi2. On a phone without the ring, a Qi2 pad still charges it. It just lies flat on the pad rather than snapping on.
+Qi2 casts wider. It brings the magnetic snap to any phone built to the standard, and it works on an iPhone just as happily. Very few Android phones actually carry the ring: Google lists its Pixelsnap Charger, "Built with Qi2 magnetic technology", as compatible with the Pixel 10 and Pixel 11 ranges. On a phone without the ring, a Qi2 pad still charges it. It just lies flat on the pad rather than snapping on.
 
 ## Which should you buy?
 

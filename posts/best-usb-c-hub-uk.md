@@ -1,32 +1,31 @@
 # Best USB C Hub 2026
 
-It's easy to buy a USB-C hub with far more ports than you'll ever plug into, so this guide sorts the best USB-C hubs by how many you need: a tidy 5-in-1 for a monitor and a couple of accessories, a 7-in-1 that adds wired networking and a card reader, and a 10-in-1 docking station that runs a whole desk. The middle rung covers a monitor, wired internet and camera cards at once, which is why UGREEN's Revodok 7-in-1 takes the top slot here. After the picks: which one to dock a Steam Deck with, and whether you need Ethernet or an SD slot at all. If you're still deciding between a small hub and a full desk dock, our [hub vs docking station guide](usb-c-hub-vs-docking-station.html) walks through where the line sits.
+It's easy to buy a USB-C hub with far more ports than you'll ever plug into, so this guide sorts the best USB-C hubs by how many you need: a tidy 5-in-1 for a monitor and a couple of accessories, and a 10-in-1 docking station that runs a whole desk. UGREEN's 10-in-1 takes the top slot here for its ten connections and the dual 4K@60Hz in its listing title. Neither pick's title names an Ethernet socket or a card reader. After the picks: which one to dock a Steam Deck with, and where to look if you need Ethernet or an SD slot. If you're still deciding between a small hub and a full desk dock, our [hub vs docking station guide](usb-c-hub-vs-docking-station.html) walks through where the line sits.
 
 ## Top picks
 
-### 1. UGREEN Revodok 7-in-1 USB C Hub with Gigabit Ethernet - Best Overall
+### 1. UGREEN Laptop Docking Station Dual Monitor (10-in-1) - Best Overall
 
-**SPP Score: 9.1 / 10** - Ethernet and 4K HDMI in a 7-in-1. Our all-round pick.
+**SPP Score: 9.2 / 10** - A 10-in-1 dock that runs the whole desk. Our all-round pick.
 
-Scorecard: Capability 8.5/10 - Versatility 9.4/10 - Build 8.5/10 - Value 8.9/10 - Fit 9.8/10
+Scorecard: Capability 9.8/10 - Versatility 9.8/10 - Build 8.5/10 - Value 8.9/10 - Fit 8.9/10
 
-Fit for this guide: A laptop desk gets its monitor, a wired connection and an SD slot from this one 7-in-1.
+Fit for this guide: Ten connections and dual 4K@60Hz give a laptop desk the most room here, though its title names no Ethernet, card reader or charging.
 
-This UGREEN's listing title packs the essentials into a 7-in-1: a 4K HDMI output for a monitor, a Gigabit Ethernet socket for a stable wired connection, an SD card reader and Power Delivery it rates at 100W for pass-through charging. That's enough to turn a port-starved laptop into a proper desk without stepping up to a 10-in-1 dock.
+This is where a hub becomes a docking station. Its listing title ends "10-in-1 Dual 4K@60Hz USB C Hub": ten connections in place of the 5-in-1's five, and a second monitor on the same laptop port. The title doesn't break down the other ports, so check the listing for the rest of the ten, Ethernet, a card reader and a charging port included. It's the pick for people who dock in the morning and don't want to think about ports again until home time. If you'd rather see the biggest desk docks on their own, our [USB-C docking station guide](best-usb-c-docking-station-uk.html) goes deeper on that class.
 
 **Pros**
-- ✓ Gigabit Ethernet built in for a steadier wired connection than Wi-Fi
-- ✓ Pass-through charging its listing title rates at 100W
-- ✓ An SD card reader for camera cards, per its listing title
+- ✓ Two monitors at dual 4K@60Hz, per its listing title
+- ✓ A 10-in-1 layout covers a full desk from one cable to the laptop
 
 **Cons**
-- ✗ Its title doesn't list the USB port mix, so check it covers your peripherals
-- ✗ Its title gives 4K HDMI without a refresh rate, so check the listing if 4K at 60Hz matters
+- ✗ Its listing title doesn't name its video sockets, so check they match your monitors' inputs
+- ✗ It names no charging wattage either, so check that figure against your laptop
 
-**Who it's for:** Anyone who wants the everyday essentials, wired internet included, in one 7-in-1 hub.
-**Who it's not for:** People running two monitors, who want the 10-in-1 built for them, and anyone whose desk is one screen and nothing else, which the 5-in-1 covers.
+**Who it's for:** Permanent desks, especially two-monitor ones, that want everything on a single dock.
+**Who it's not for:** Anyone with one screen and a handful of accessories, which the 5-in-1 covers.
 
-[Check price](https://www.amazon.co.uk/dp/B09XZTG91F?linkCode=ll2&tag=souvlakia-21)
+[Check price](https://www.amazon.co.uk/dp/B0BXDQS4BD?linkCode=ll2&tag=souvlakia-21)
 
 ---
 
@@ -45,63 +44,39 @@ If your desk is really just a monitor, a couple of USB accessories and the lapto
 - ✓ Up to 85W to the laptop through the hub, per its listing title ("85W Max PD")
 
 **Cons**
-- ✗ Its listing title names no Ethernet socket, so a wired desk means stepping up to the 7-in-1
-- ✗ Five connections in all, the fewest here, so a busy desk outgrows it
+- ✗ Its listing title names no Ethernet socket, so a wired desk means adding a separate adapter
+- ✗ Five connections in all, half the 10-in-1's count, so a busy desk outgrows it
 
 **Who it's for:** Light setups that need a screen and a few USB ports, and nothing they'll leave unused.
-**Who it's not for:** Anyone who wants room to grow, or a card reader the 7-in-1's title names.
+**Who it's not for:** Anyone who wants room to grow, or a card reader, which its title doesn't name.
 
 [Check price](https://www.amazon.co.uk/dp/B0BQLLB61B?linkCode=ll2&tag=souvlakia-21)
 
 ---
 
-### 3. UGREEN Laptop Docking Station Dual Monitor (10-in-1) - Best Premium
-
-**SPP Score: 9.0 / 10** - A 10-in-1 dock that runs the whole desk. Our pick for maximum capability.
-
-Scorecard: Capability 9.8/10 - Versatility 9.8/10 - Build 8.5/10 - Value 8.9/10 - Fit 8.0/10
-
-Fit for this guide: A 10-in-1 dock for dual monitors is more hub than a single-screen desk fills.
-
-This is where a hub becomes a docking station. Its listing title ends "10-in-1 Dual 4K@60Hz USB C Hub": ten connections in place of the 7-in-1's seven, and a second monitor on the same laptop port. The title doesn't break down the other ports, so check the listing for the rest of the ten. It's the pick for people who dock in the morning and don't want to think about ports again until home time. If you'd rather see the biggest desk docks on their own, our [USB-C docking station guide](best-usb-c-docking-station-uk.html) goes deeper on that class.
-
-**Pros**
-- ✓ Two monitors at dual 4K@60Hz, per its listing title
-- ✓ A 10-in-1 layout covers a full desk from one cable to the laptop
-
-**Cons**
-- ✗ Its listing title doesn't name its video sockets, so check they match your monitors' inputs
-
-**Who it's for:** Permanent desks, especially two-monitor ones, that want everything on a single dock.
-**Who it's not for:** Anyone with one screen and a handful of accessories.
-
-[Check price](https://www.amazon.co.uk/dp/B0BXDQS4BD?linkCode=ll2&tag=souvlakia-21)
-
----
-
 ## Quick verdict
 
-For one monitor, wired internet and a card reader, the **[UGREEN Revodok 7-in-1 USB C Hub with Gigabit Ethernet](https://www.amazon.co.uk/dp/B09XZTG91F?linkCode=ll2&tag=souvlakia-21)** hits the right balance. If your desk is simpler, the **[Anker USB C Hub 5-in-1 with 4K HDMI](https://www.amazon.co.uk/dp/B0BQLLB61B?linkCode=ll2&tag=souvlakia-21)** does the core job with nothing spare. And for two monitors with everything on one dock: **[UGREEN Laptop Docking Station Dual Monitor (10-in-1)](https://www.amazon.co.uk/dp/B0BXDQS4BD?linkCode=ll2&tag=souvlakia-21)**.
+For two monitors, or a desk with plenty to plug in, the **[UGREEN Laptop Docking Station Dual Monitor (10-in-1)](https://www.amazon.co.uk/dp/B0BXDQS4BD?linkCode=ll2&tag=souvlakia-21)** has the most room. If your desk is simpler, the **[Anker USB C Hub 5-in-1 with 4K HDMI](https://www.amazon.co.uk/dp/B0BQLLB61B?linkCode=ll2&tag=souvlakia-21)** does the core job with nothing spare.
 
 ## Using a hub with a Steam Deck
 
-Dock a Steam Deck with the Revodok 7-in-1. UGREEN's listing names the Steam Deck among the devices it works with, and it has what a Deck on the telly uses: HDMI out and Ethernet for big downloads; check the listing for the USB ports a wired pad, keyboard or mouse needs. Plug the Deck's own charger, which Valve lists as a "PD3.0 Type C power supply, 45W", into the hub's PD charging port and the hub passes power on to the Deck while it plays. That is the job of USB Power Delivery: "power delivery along with data over a single cable", in the USB-IF's words. Away from the telly, the Steam Deck question in our [20000mAh power bank guide](best-power-bank-20000mah-uk.html) covers which banks keep it going.
+Dock a Steam Deck with the Anker 5-in-1. A Deck on the telly needs HDMI out and a charging port, and the Anker's listing title is the one here that names both: 4K HDMI and "85W Max PD". It doesn't name the Steam Deck, so check the listing for that, and for the USB ports a wired pad, keyboard or mouse needs. It names no Ethernet socket either, so plan on Wi-Fi for big downloads. Plug the Deck's own charger, which Valve lists as a "PD3.0 Type C power supply, 45W", into the hub's PD charging port and the hub passes power on to the Deck while it plays. That is the job of USB Power Delivery: "power delivery along with data over a single cable", in the USB-IF's words. Away from the telly, the Steam Deck question in our [20000mAh power bank guide](best-power-bank-20000mah-uk.html) covers which banks keep it going.
 
 ## Do you need Ethernet or an SD slot on the hub?
 
-For a wired connection, the 7-in-1's listing title names Gigabit Ethernet; the 10-in-1's title doesn't name one, so check its listing. If your broadband is faster than a gigabit, or the socket is all you need, our [USB-C Ethernet adapter guide](best-usb-c-ethernet-adapter.html) covers stand-alone adapters up to 5G.
+For a wired connection, neither hub's listing title names an Ethernet socket, so check the listing before you count on one. If the socket is all you need, our [USB-C Ethernet adapter guide](best-usb-c-ethernet-adapter.html) covers stand-alone adapters up to 5G.
 
-For camera cards, the 7-in-1 has the reader built in. If you offload camera cards every day, a dedicated reader is worth a look, and our [USB-C SD card reader guide](best-usb-c-sd-card-reader-uk.html) includes a dual-slot UHS-II model.
+For camera cards, neither title names a reader. Our [USB-C SD card reader guide](best-usb-c-sd-card-reader-uk.html) covers dedicated ones and includes a dual-slot UHS-II model. If you want Ethernet and card slots in one box, the 13-in-1 Anker in our [USB-C docking station guide](best-usb-c-docking-station-uk.html) has both.
 
 ## Hubs for a specific laptop or desk
 
 - On a **MacBook Air M1**? See our [best USB-C hub for the MacBook Air M1](best-usb-c-hub-for-macbook-air-m1.html).
-- Using an **iPad Pro**? The same [MacBook Air M1 hub guide](best-usb-c-hub-for-macbook-air-m1.html) has a section on which pick suits an iPad Pro desk.
+- Using an **iPad Pro**? The same [MacBook Air M1 hub guide](best-usb-c-hub-for-macbook-air-m1.html) has a section on using a hub with one.
 - Docking a **Lenovo ThinkPad**, or running **two or three monitors** from one laptop? Our [USB-C docking station guide](best-usb-c-docking-station-uk.html) has a two-screen pick, a three-screen pick and a ThinkPad section.
 
 ## How we chose
 
-We started from the ports a laptop desk uses day to day, not the longest spec list. A hub earns its place by covering a real setup, so we weighed display output, pass-through charging wattage, whether wired Ethernet is on board and how many connections you get. Claims like wattage and dual-4K support are taken from each listing title, and we say so where it matters.
+We started from the ports a laptop desk uses day to day, not the longest spec list. A hub earns its place by covering a real setup, so we weighed display output, pass-through charging wattage and how many connections you get. Claims like wattage and dual-4K support are taken from each listing title, and we say so where it matters.
 
 ## FAQ
 

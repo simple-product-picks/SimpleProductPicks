@@ -1,6 +1,6 @@
 # Best USB C Ethernet Adapter UK 2026
 
-A USB-C Ethernet adapter gives a laptop, tablet or mini PC with no Ethernet port a wired connection through USB-C. The three picks below cover Gigabit, 2.5G and 5G. If you would rather add Ethernet and extra ports in one device, see our [USB-C hub](best-usb-c-hub-uk.html) guide.
+A USB-C Ethernet adapter gives a laptop, tablet or mini PC with no Ethernet port a wired connection through USB-C. The three picks below cover Gigabit, 2.5G and 5G. If you would rather add Ethernet and extra ports in one device, see our [USB-C docking station](best-usb-c-docking-station-uk.html) guide.
 
 ## Top picks
 
