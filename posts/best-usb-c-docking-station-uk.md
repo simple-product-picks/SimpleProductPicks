@@ -1,6 +1,6 @@
 # Best USB C Docking Station 2026
 
-A good docking station turns a laptop into a proper desk setup: one cable in, and your displays, wired network, storage and accessories are all connected. This guide picks the best USB-C docking stations for desks in 2026, from a two-screen dock to a Thunderbolt 4 station.
+A good docking station turns a laptop into a proper desk setup: one cable in, and your displays, wired network, storage and accessories are all connected. This guide picks the best USB-C docking stations for desks, from a two-screen dock to a Thunderbolt 4 station.
 
 If you just need a couple of extra ports on the move, a compact hub is the better tool (we compare the two in our [hub vs docking station guide](usb-c-hub-vs-docking-station.html)). But if your laptop lives on a desk with monitors and Ethernet, a dedicated dock is the tidier answer (and if wired networking is the only thing you're missing, a simple [USB-C Ethernet adapter](best-usb-c-ethernet-adapter.html) covers that on its own). If what you're adding is a hard drive or a printer rather than screens, our explainer on [whether you need a powered USB hub](do-you-need-a-powered-usb-hub.html) covers when a hub without its own power runs short.
 

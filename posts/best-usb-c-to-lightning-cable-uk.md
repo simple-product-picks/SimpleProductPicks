@@ -66,7 +66,7 @@ Certification comes first. Apple recommends only using accessories that carry th
 
 ## FAQ
 
-**Q: Do I still need a USB-C to Lightning cable in 2026?**
+**Q: Do I still need a USB-C to Lightning cable?**
 A: Yes, if you are charging an iPhone 14 or earlier, a Lightning AirPods case, or an older iPad or accessory that still uses a Lightning port. The iPhone 15 and later switched to USB-C and use a USB-C to USB-C cable instead.
 
 **Q: Does an MFi cable charge my iPhone faster?**

@@ -1,6 +1,6 @@
 # Best Thunderbolt 4 Cable 2026
 
-Thunderbolt 4 promises a lot from one port: displays, storage, docking and charging down a single cable. But the cable itself is where setups quietly go wrong, because not every USB-C lead can carry the full 40Gbps, and the differences are invisible from the outside. This guide picks the best Thunderbolt 4 and USB4 cables for desks in 2026, so the lead between your laptop and your dock is never the bottleneck.
+Thunderbolt 4 promises a lot from one port: displays, storage, docking and charging down a single cable. But the cable itself is where setups quietly go wrong, because not every USB-C lead can carry the full 40Gbps, and the differences are invisible from the outside. This guide picks the best Thunderbolt 4 and USB4 cables for desks, so the lead between your laptop and your dock is never the bottleneck.
 
 If you are pairing one of these with a dock, our [USB-C docking station guide](best-usb-c-docking-station-uk.html) covers the other end of the cable. Here are the three leads we would trust.
 
